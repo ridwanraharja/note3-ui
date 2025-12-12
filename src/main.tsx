@@ -1,12 +1,12 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "./index.css";
-import App from "./App.tsx";
+import "@/index.css";
 import { Provider } from "react-redux";
-import store from "./redux/store.ts";
 import { WagmiProvider } from "wagmi";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { config } from "./config/wagmi.ts";
+import App from "@/App.tsx";
+import store from "@/redux/store";
+import { config } from "@/config/wagmi";
 
 const queryClient = new QueryClient();
 
